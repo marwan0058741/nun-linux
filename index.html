@@ -181,7 +181,8 @@ code{background:rgba(255,255,255,.07);padding:2px 7px;border-radius:6px;font-siz
     <p style="color:var(--dim);font-size:14px;margin:6px 0 0">نسخة ٦٤-بت، عربي، لايف — جاهزة للإقلاع من فلاشة أو جهاز افتراضي.</p>
     <div class="file">Nun-Linux-1.0-amd64.iso · 669 MiB (701,497,344 bytes) · BIOS + UEFI</div>
     <div class="hash">SHA256: 3f85295af3e7a844bf1ab1da57c2bf4e7354f245c9e65e42cbd93392a56afdfe</div>
-    <a class="btn" id="dlBtn" href="#" rel="noopener">التحميل من أرشيف الإنترنت</a>
+    <a class="btn" id="dlBtn" href="https://archive.org/download/nun-linux-1.0/Nun-Linux-1.0-amd64.iso" rel="noopener">تحميل الـISO — ٦٦٩ ميجا</a>
+    <div style="margin-top:10px"><a href="https://archive.org/details/nun-linux-1.0" style="font-size:12px;color:var(--dim2)">صفحة الإصدار على أرشيف الإنترنت</a></div>
     <div style="margin-top:14px;font-size:12px;color:var(--dim2)">لينك دائم على Internet Archive — تقدر تكمل التحميل لو النت قطع.</div>
   </div>
 </div></section>
@@ -193,9 +194,9 @@ code{background:rgba(255,255,255,.07);padding:2px 7px;border-radius:6px;font-siz
 
 <script>
 // الزرار بيتظبط على لينك أرشيف الإنترنت بعد الرفع
-const ARCHIVE_URL = "";
+const ARCHIVE_URL = "https://archive.org/download/nun-linux-1.0/Nun-Linux-1.0-amd64.iso";
 const b = document.getElementById("dlBtn");
-if (ARCHIVE_URL) { b.href = ARCHIVE_URL; } else { b.href = "#"; b.textContent = "التحميل — قريبًا"; b.style.opacity = ".55"; }
+if (ARCHIVE_URL) { b.href = ARCHIVE_URL; b.target = "_blank"; b.textContent = "تحميل الـISO — ٦٦٩ ميجا"; } else { b.href = "#"; b.textContent = "التحميل — قريبًا"; b.style.opacity = ".55"; }
 </script>
 </body>
 </html>
